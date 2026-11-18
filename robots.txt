@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationalpharetta.com/sitemap.xml
